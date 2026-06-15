@@ -1,0 +1,10 @@
+pandas
+numpy
+mysql-connector-python
+matplotlib
+seaborn
+openpyxl
+python-dotenv
+requests
+python-telegram-bot==20.0
+schedule
